@@ -5,3 +5,7 @@ remember: rebuild package with
 rebuild singular with
 
 ./sage -f singular
+
+rebuild sage:
+
+ -br, -ba, and -ba-force
